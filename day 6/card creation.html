@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Card Design</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background:#f4f4f4;
+            padding:40px;
+        }
+
+        .container{
+            display:flex;
+            justify-content:center;
+            gap:25px;
+            flex-wrap:wrap;
+        }
+
+        .card{
+            width:300px;
+            background:white;
+            border-radius:20px;
+            overflow:hidden;
+            box-shadow:0 4px 10px rgba(0,0,0,0.2);
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-10px);
+            box-shadow:0 8px 16px rgba(0,0,0,0.3);
+        }
+
+        .card img{
+            width:100%;
+            height:200px;
+            object-fit:cover;
+        }
+
+        .content{
+            padding:15px;
+            text-align:center;
+        }
+
+        .content h3{
+            color:#333;
+            margin-bottom:10px;
+        }
+
+        .content p{
+            color:gray;
+            font-size:15px;
+            margin-bottom:15px;
+        }
+
+        .price{
+            font-size:22px;
+            font-weight:bold;
+            color:green;
+            margin-bottom:15px;
+            display:block;
+        }
+
+        .cart{
+            width:100%;
+            padding:12px;
+            border:none;
+            border-radius:8px;
+            background:rgb(6,238,6);
+            color:white;
+            font-size:18px;
+            
+        }
+
+        .cart:hover{
+            background:green;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="card">
+            <img src="pic 1.jpg" alt="Food">
+            <div class="content">
+                <h3>Chicken Soup</h3>
+                <p>Hot and delicious chicken soup.</p>
+                <span class="price">₹199</span>
+                <button class="cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="pic 2.jpg" alt="Food">
+            <div class="content">
+                <h3>Pasta</h3>
+                <p>Italian style creamy pasta.</p>
+                <span class="price">₹249</span>
+                <button class="cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="pic 3.jpg" alt="Food">
+            <div class="content">
+                <h3>Grilled Chicken</h3>
+                <p>Fresh grilled chicken with spices.</p>
+                <span class="price">₹299</span>
+                <button class="cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="pic 4.jpg" alt="Food">
+            <div class="content">
+                <h3>Special Combo</h3>
+                <p>Tasty combo meal for everyone.</p>
+                <span class="price">₹349</span>
+                <button class="cart">Add to Cart</button>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>

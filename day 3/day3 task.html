@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Portfolio Card</title>
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:'Times New Roman', serif;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            min-height:100vh;
+            background-color:#f5f5f5;
+        }
+
+        .card{
+            background:white;
+            padding:40px 30px;
+            text-align:center;
+            width:500px;
+            border-radius:10px;
+            box-shadow:0 4px 20px rgba(0,0,0,0.15);
+        }
+
+        .title{
+            background-color:rgb(237,12,196);
+            color:white;
+            padding:20px;
+            border:2px solid rgb(165,28,28);
+            margin-bottom:25px;
+        }
+
+        .quote{
+            margin-bottom:25px;
+            font-size:22px;
+        }
+
+        .details{
+            background-color:rgb(237,12,196);
+            color:white;
+            padding:20px;
+            border:2px solid black;
+            margin-bottom:25px;
+        }
+
+        .buttons button{
+            font-size:20px;
+            padding:10px 30px;
+            background-color:rgb(6,138,24);
+            color:white;
+            border:2px solid rgb(165,28,28);
+            margin:10px;
+            cursor:pointer;
+        }
+
+        .buttons button:hover{
+            transform:scale(1.05);
+        }
+
+        .social-icons{
+            margin-top:25px;
+        }
+
+        .social-icons a{
+            font-size:40px;
+            margin:15px;
+            display:inline-block;
+            transition:0.3s;
+        }
+
+        .social-icons a:hover{
+            transform:scale(1.2);
+        }
+
+        .fa-instagram{
+            color:#E1306C;
+        }
+
+        .fa-linkedin{
+            color:#0077B5;
+        }
+
+        .fa-github{
+            color:black;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <div class="title">
+        <h2>Adhilakshmi S</h2>
+        <br>
+        <h2>Frontend Developer</h2>
+    </div>
+
+    <div class="quote">
+        <b>"Turning ideas into interactive experiences."</b>
+    </div>
+
+    <div class="details">
+        <h3>Posts: 250 | Followers: 5k | Following: 100</h3>
+    </div>
+
+    <div class="buttons">
+        <button>Follow</button>
+        <button>Message</button>
+    </div>
+
+    <div class="social-icons">
+
+        <a href="https://www.instagram.com" target="_blank">
+            <i class="fab fa-instagram"></i>
+        </a>
+
+        <a href="https://www.linkedin.com" target="_blank">
+            <i class="fab fa-linkedin"></i>
+        </a>
+
+        <a href="https://github.com" target="_blank">
+            <i class="fab fa-github"></i>
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+</html>
