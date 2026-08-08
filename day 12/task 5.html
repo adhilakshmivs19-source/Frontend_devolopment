@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Task 5</title>
+</head>
+<body>
+
+<input type="text" id="name" placeholder="Student Name">
+
+<input type="number" id="marks" placeholder="Marks">
+
+<button onclick="checkResult()">Check Result</button>
+
+<h3 id="output"></h3>
+
+<script>
+
+function checkResult(){
+
+let name=document.getElementById("name").value;
+
+let marks=document.getElementById("marks").value;
+
+let grade="";
+
+let result="";
+
+if(marks>=90)
+grade="A";
+
+else if(marks>=75)
+grade="B";
+
+else if(marks>=50)
+grade="C";
+
+else
+grade="F";
+
+if(marks>=50)
+result="Pass";
+
+else
+result="Fail";
+
+document.getElementById("output").innerHTML=
+"Name : "+name+
+"<br>Marks : "+marks+
+"<br>Grade : "+grade+
+"<br>Result : "+result;
+
+}
+
+</script>
+
+</body>
+</html>

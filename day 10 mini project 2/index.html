@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Online Quiz</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Online Quiz Application</h1>
+
+<!-- Category Section -->
+
+<div id="categoryPage">
+
+<h2>Select Quiz Category</h2>
+
+<div class="card-container">
+
+<div class="card" onclick="startQuiz('frontend')">
+<h3>Frontend Development</h3>
+<p>HTML, CSS, JavaScript</p>
+</div>
+
+<div class="card" onclick="startQuiz('analytics')">
+<h3>Data Analytics</h3>
+<p>Excel, SQL, Power BI</p>
+</div>
+
+<div class="card" onclick="startQuiz('ml')">
+<h3>Machine Learning</h3>
+<p>Python, ML Algorithms</p>
+</div>
+
+<div class="card" onclick="startQuiz('dbms')">
+<h3>DBMS</h3>
+<p>SQL, Keys, Joins</p>
+</div>
+
+</div>
+
+</div>
+
+<!-- Quiz Page -->
+
+<div id="quizPage" style="display:none;">
+
+<h2 id="quizTitle"></h2>
+
+<div id="questionContainer"></div>
+
+<button id="submitBtn">Submit Quiz</button>
+
+<h2 id="score"></h2>
+
+</div>
+
+</div>
+
+<script src="questions.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

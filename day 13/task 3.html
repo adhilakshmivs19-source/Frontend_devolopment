@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Async/Await</title>
+</head>
+<body>
+
+<script>
+
+// 2 seconds wait function
+function delay() {
+    return new Promise(resolve => {
+        setTimeout(resolve, 2000);
+    });
+}
+
+// Async function
+async function loadData() {
+    console.log("Loading...");
+    
+    await delay();
+
+    console.log("Data Loaded Successfully!");
+}
+
+// Function Call
+loadData();
+
+</script>
+
+</body>
+</html>

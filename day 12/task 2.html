@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Task 2</title>
+</head>
+<body>
+
+<p id="para">
+This is DOM Manipulation Paragraph.
+</p>
+
+<button onclick="hideText()">Hide</button>
+
+<button onclick="showText()">Show</button>
+
+<script>
+
+function hideText(){
+    document.getElementById("para").style.display="none";
+}
+
+function showText(){
+    document.getElementById("para").style.display="block";
+}
+
+</script>
+
+</body>
+</html>

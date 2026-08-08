@@ -1,0 +1,10 @@
+function checkevenodd(number){
+    if (number%2===0){
+        console.log(number,"is even");
+    }
+    else{
+        console.log(number,"is odd");
+    }
+}
+checkevenodd(8);
+checkevenodd(7);
