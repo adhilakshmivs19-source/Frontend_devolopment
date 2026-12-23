@@ -1,0 +1,60 @@
+.api-page{
+    padding:60px 8%;
+    background:#f5f7fb;
+}
+
+.api-page h1{
+    text-align:center;
+    margin-bottom:40px;
+    color:#1e3a8a;
+}
+
+.api-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.api-card{
+    background:white;
+    border-radius:15px;
+    padding:20px;
+    text-align:center;
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.api-card:hover{
+    transform:translateY(-8px);
+}
+
+.api-card img{
+    width:100%;
+    height:220px;
+    object-fit:contain;
+}
+
+.api-card h3{
+    margin:15px 0;
+    font-size:18px;
+}
+
+.api-card p{
+    font-size:20px;
+    color:#2563eb;
+    margin-bottom:15px;
+}
+
+.api-card button{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.loading{
+    text-align:center;
+    padding:80px;
+}
